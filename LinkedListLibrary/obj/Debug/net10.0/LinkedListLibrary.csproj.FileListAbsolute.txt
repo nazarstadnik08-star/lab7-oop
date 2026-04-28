@@ -1,0 +1,11 @@
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/LinkedListLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/LinkedListLibrary.AssemblyInfoInputs.cache
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/LinkedListLibrary.AssemblyInfo.cs
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/LinkedListLibrary.csproj.CoreCompileInputs.cache
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/bin/Debug/net10.0/LinkedListLibrary.deps.json
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/bin/Debug/net10.0/LinkedListLibrary.dll
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/bin/Debug/net10.0/LinkedListLibrary.pdb
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/LinkedListLibrary.dll
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/refint/LinkedListLibrary.dll
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/LinkedListLibrary.pdb
+/Users/macbooknazar/Coding /OP2/LinkedListLibrary/obj/Debug/net10.0/ref/LinkedListLibrary.dll
